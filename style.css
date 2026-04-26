@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    /* width: 470px;
+    height: 575px; */
+    width: 400px;
+    height: 570px;
+    background-color: black;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.screens {
+    width: 365px;
+    height: 85px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.functions {
+    /* width: 425px;
+    height: 425px; */
+    width: 370px;
+    height: 420px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 4px;
+    border-radius: 10px;
+    align-content: center;
+}
+
+.box {
+    width: 78px;
+    height: 65px;
+    background-color: black;
+    border-radius: 10px;
+    box-shadow: 0 0 4px #332f2f;
+    color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 33px;
+    border: 1px solid transparent;
+    outline: none;
+}
+
+.box:hover {
+    background-color: #332f2f;
+    cursor: pointer;
+}
+
+.box:active {
+    border: 1px solid whitesmoke;
+    box-shadow: 0 0 4px black;
+}
+
+.res {
+    width: 162px;
+}
+
+.inp {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    border: none;
+    font-size: 43px;
+    outline: none;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 10px;
+}
